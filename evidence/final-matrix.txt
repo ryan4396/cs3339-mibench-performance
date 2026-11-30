@@ -1,0 +1,11 @@
+Final experiment matrix approved after Capi and Brooks pilots.
+Counter collection: split-event.
+Repetitions: one unrecorded warm-up plus five measured runs per event group.
+Baseline: Bitcount 50M; Qsort 500K; JPEG 2048x2048; String Search 2500; FFT 512x16384; CRC 16 MiB.
+Qsort working set: 100K, 500K, 2M records.
+JPEG working set: 512x512, 2048x2048, 4096x4096.
+CRC working set: 1 MiB, 16 MiB, 64 MiB.
+Bitcount sweep: 10M, 50M, 140M iterations.
+String Search sweep: 500, 2500, 5500 runs.
+FFT wave sweep: 128, 512, 2048 waves at length 16384.
+FFT length sweep: 4096, 16384, 65536 at 512 waves.

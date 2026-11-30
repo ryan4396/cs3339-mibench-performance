@@ -1,0 +1,186 @@
+{
+  "generated_from": [
+    "capi-measurements.tar.gz",
+    "brooks-measurements.tar.gz"
+  ],
+  "source_commit": "54cdff6764b231fdb0a6e45c36c0cb8e7acf74ee",
+  "manifest_match": true,
+  "run_all_match": true,
+  "audits": [
+    {
+      "host": "capi",
+      "archive": "capi-measurements.tar.gz",
+      "archive_sha256": "9026cb394ec57d12addd13b57c79701d1ed1ff4c4f5615788b8445a41ea72911",
+      "index_rows": 280,
+      "pilot_rows": 10,
+      "full_index_rows": 270,
+      "paired_full_run_rows": 135,
+      "full_configurations": 27,
+      "core_index_rows": 135,
+      "cache_index_rows": 135,
+      "all_status_files": 280,
+      "bad_statuses": 0,
+      "missing_files": 0,
+      "missing_pairs": 0,
+      "event_errors": 0,
+      "stderr_nonempty": 0,
+      "event_records": 810,
+      "minimum_running_percent": 100.0,
+      "maximum_running_percent": 100.0,
+      "maximum_core_load_1m": 0.99,
+      "maximum_cache_load_1m": 1.17,
+      "manifest_sha256": "c744d79f7da55e4546a6798cd63e7d4381b1a88190f7329440f856963ee6b0fc",
+      "run_all_sha256": "fa81cf295dbd0920a9d8723e1352b8b40198d220a188f7679c931c50b330c866",
+      "source_commit_present": true
+    },
+    {
+      "host": "brooks",
+      "archive": "brooks-measurements.tar.gz",
+      "archive_sha256": "5066a674f90cc297dc1d63e254f7a3404df4f05313aca4203b282e1caef9cc80",
+      "index_rows": 280,
+      "pilot_rows": 10,
+      "full_index_rows": 270,
+      "paired_full_run_rows": 135,
+      "full_configurations": 27,
+      "core_index_rows": 135,
+      "cache_index_rows": 135,
+      "all_status_files": 280,
+      "bad_statuses": 0,
+      "missing_files": 0,
+      "missing_pairs": 0,
+      "event_errors": 0,
+      "stderr_nonempty": 0,
+      "event_records": 810,
+      "minimum_running_percent": 100.0,
+      "maximum_running_percent": 100.0,
+      "maximum_core_load_1m": 0.91,
+      "maximum_cache_load_1m": 0.96,
+      "manifest_sha256": "c744d79f7da55e4546a6798cd63e7d4381b1a88190f7329440f856963ee6b0fc",
+      "run_all_sha256": "fa81cf295dbd0920a9d8723e1352b8b40198d220a188f7679c931c50b330c866",
+      "source_commit_present": true
+    }
+  ],
+  "key_findings": {
+    "baseline_speedup_min": 1.3539094650205765,
+    "baseline_speedup_max": 3.15,
+    "baseline_fastest_benchmark": "String Search",
+    "brooks_faster_configurations": 25,
+    "tied_configurations": 1,
+    "capi_faster_configurations": 1,
+    "high_variability": [
+      {
+        "host": "brooks",
+        "study": "working_set",
+        "benchmark": "jpeg",
+        "config": "image_512x512",
+        "runtime_mean_s": 0.07200000000000001,
+        "runtime_stdev_s": 0.01095445115010332,
+        "runtime_cv": 0.1521451548625461,
+        "runtime_min_s": 0.06,
+        "runtime_max_s": 0.09
+      },
+      {
+        "host": "capi",
+        "study": "working_set",
+        "benchmark": "qsort",
+        "config": "vectors_100000",
+        "runtime_mean_s": 0.14,
+        "runtime_stdev_s": 0.017320508075688777,
+        "runtime_cv": 0.12371791482634839,
+        "runtime_min_s": 0.13,
+        "runtime_max_s": 0.17
+      },
+      {
+        "host": "brooks",
+        "study": "working_set",
+        "benchmark": "qsort",
+        "config": "vectors_100000",
+        "runtime_mean_s": 0.084,
+        "runtime_stdev_s": 0.008944271909999161,
+        "runtime_cv": 0.10647942749999001,
+        "runtime_min_s": 0.08,
+        "runtime_max_s": 0.1
+      },
+      {
+        "host": "brooks",
+        "study": "baseline",
+        "benchmark": "stringsearch",
+        "config": "runs_2500",
+        "runtime_mean_s": 0.6399999999999999,
+        "runtime_stdev_s": 0.06164414002968977,
+        "runtime_cv": 0.09631896879639028,
+        "runtime_min_s": 0.61,
+        "runtime_max_s": 0.75
+      },
+      {
+        "host": "capi",
+        "study": "working_set",
+        "benchmark": "jpeg",
+        "config": "image_512x512",
+        "runtime_mean_s": 0.052000000000000005,
+        "runtime_stdev_s": 0.004472135954999577,
+        "runtime_cv": 0.08600261451922263,
+        "runtime_min_s": 0.05,
+        "runtime_max_s": 0.06
+      }
+    ],
+    "compute_scaling": [
+      {
+        "study": "compute_bitcount",
+        "study_label": "Compute Bitcount",
+        "host": "capi",
+        "parameter_ratio": 14.0,
+        "runtime_ratio": 13.794392523364483
+      },
+      {
+        "study": "compute_bitcount",
+        "study_label": "Compute Bitcount",
+        "host": "brooks",
+        "parameter_ratio": 14.0,
+        "runtime_ratio": 13.169811320754716
+      },
+      {
+        "study": "compute_stringsearch",
+        "study_label": "Compute String Search",
+        "host": "capi",
+        "parameter_ratio": 11.0,
+        "runtime_ratio": 10.775609756097564
+      },
+      {
+        "study": "compute_stringsearch",
+        "study_label": "Compute String Search",
+        "host": "brooks",
+        "parameter_ratio": 11.0,
+        "runtime_ratio": 8.905405405405407
+      },
+      {
+        "study": "compute_fft_waves",
+        "study_label": "Compute FFT Waves",
+        "host": "capi",
+        "parameter_ratio": 16.0,
+        "runtime_ratio": 13.408376963350785
+      },
+      {
+        "study": "compute_fft_waves",
+        "study_label": "Compute FFT Waves",
+        "host": "brooks",
+        "parameter_ratio": 16.0,
+        "runtime_ratio": 11.375
+      },
+      {
+        "study": "compute_fft_length",
+        "study_label": "Compute FFT Length",
+        "host": "capi",
+        "parameter_ratio": 16.0,
+        "runtime_ratio": 15.385964912280702
+      },
+      {
+        "study": "compute_fft_length",
+        "study_label": "Compute FFT Length",
+        "host": "brooks",
+        "parameter_ratio": 16.0,
+        "runtime_ratio": 13.144444444444442
+      }
+    ]
+  }
+}
